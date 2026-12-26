@@ -1,7 +1,7 @@
 {
- "code": 11,
- "name": "1.8.1",
- "apk": "Vrijeme-1.8.1.apk",
- "sha256": "651db0c32d3fafd3d7ce4b3a757c73341fdd7ba763baab42c0721c46f5ae4edf",
- "notes": "Pretraga sada prvo nudi velike svjetske gradove, i po našim imenima."
+ "code": 12,
+ "name": "1.8.2",
+ "apk": "Vrijeme-1.8.2.apk",
+ "sha256": "bcbbb9277b2a2235d27aa3e326ff769ba9de65351082dc16e51262944042a957",
+ "notes": "Nova verzija se instalira čim izađeš iz aplikacije, i kad je force stop."
 }
