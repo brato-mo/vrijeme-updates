@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "1.5",
- "apk": "Vrijeme-1.5.apk",
- "sha256": "9087d51e36c38893f7f1d6e5dcd10fec6d3928892844e3bc32635c3dd5b625f4",
- "notes": "Ukloni polje prevlačenjem udesno, premjesti ga držanjem prsta, i puno novih opcija u postavkama."
+ "code": 8,
+ "name": "1.6",
+ "apk": "Vrijeme-1.6.apk",
+ "sha256": "3e81daf4f7a5f132375fb1f72e62bae34ba955c6a07429087aa94dda6b529f29",
+ "notes": "Sadašnje vrijeme s 10 najbližih domaćih stanica, a prognoza je popravljena prema njima."
 }
