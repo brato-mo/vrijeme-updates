@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "1.4",
- "apk": "Vrijeme-1.4.apk",
- "sha256": "27e6bfc72e9d7395dea9bd6a1a3974560f568e64e1ab977add1afa60be728494",
- "notes": "Jutarnja poruka, upozorenja, moja lokacija, put na posao, cijela odjeća i življi čovječuljak."
+ "code": 7,
+ "name": "1.5",
+ "apk": "Vrijeme-1.5.apk",
+ "sha256": "9087d51e36c38893f7f1d6e5dcd10fec6d3928892844e3bc32635c3dd5b625f4",
+ "notes": "Ukloni polje prevlačenjem udesno, premjesti ga držanjem prsta, i puno novih opcija u postavkama."
 }
