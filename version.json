@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "1.3.1",
- "apk": "Vrijeme-1.3.1.apk",
- "sha256": "a50000c4c56d5bef889001c409066a96c6af7521d7388da6d4ddbfa71445d53c",
- "notes": "Povlačenje nadole odmah traži novu prognozu, a na dnu piše kad je preuzeta."
+ "code": 6,
+ "name": "1.4",
+ "apk": "Vrijeme-1.4.apk",
+ "sha256": "27e6bfc72e9d7395dea9bd6a1a3974560f568e64e1ab977add1afa60be728494",
+ "notes": "Jutarnja poruka, upozorenja, moja lokacija, put na posao, cijela odjeća i življi čovječuljak."
 }
