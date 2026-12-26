@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.8",
- "apk": "Vrijeme-1.8.apk",
- "sha256": "444bd76a6253f4459e525d755a7a2b501a4f483d47786f06d573b7ba02e73bdb",
- "notes": "Devet vrsta slova, snijeg i led na ekranu, i widgeti po gradovima."
+ "code": 11,
+ "name": "1.8.1",
+ "apk": "Vrijeme-1.8.1.apk",
+ "sha256": "651db0c32d3fafd3d7ce4b3a757c73341fdd7ba763baab42c0721c46f5ae4edf",
+ "notes": "Pretraga sada prvo nudi velike svjetske gradove, i po našim imenima."
 }
