@@ -1,7 +1,7 @@
 {
- "code": 9,
- "name": "1.7",
- "apk": "Vrijeme-1.7.apk",
- "sha256": "781c2c486170fa56099ca391a5569e2e208d45a480817ec93e716c80f30f8a8f",
- "notes": "Aplikacija se od sada ažurira sama, bez dodira."
+ "code": 10,
+ "name": "1.8",
+ "apk": "Vrijeme-1.8.apk",
+ "sha256": "444bd76a6253f4459e525d755a7a2b501a4f483d47786f06d573b7ba02e73bdb",
+ "notes": "Devet vrsta slova, snijeg i led na ekranu, i widgeti po gradovima."
 }
