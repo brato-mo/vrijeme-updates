@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "1.6",
- "apk": "Vrijeme-1.6.apk",
- "sha256": "3e81daf4f7a5f132375fb1f72e62bae34ba955c6a07429087aa94dda6b529f29",
- "notes": "Sadašnje vrijeme s 10 najbližih domaćih stanica, a prognoza je popravljena prema njima."
+ "code": 9,
+ "name": "1.7",
+ "apk": "Vrijeme-1.7.apk",
+ "sha256": "781c2c486170fa56099ca391a5569e2e208d45a480817ec93e716c80f30f8a8f",
+ "notes": "Aplikacija se od sada ažurira sama, bez dodira."
 }
