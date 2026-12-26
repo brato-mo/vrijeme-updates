@@ -1,7 +1,7 @@
 {
- "code": 2,
- "name": "1.1",
- "apk": "Vrijeme-1.1.apk",
- "sha256": "a72422c524875a1cf65e1f94bf76e4d6a75fbfd146129f13623155b3677f2a19",
- "notes": "Zbijeniji ekran, datumi, postavke i više gradova."
+ "code": 3,
+ "name": "1.2",
+ "apk": "Vrijeme-1.2.apk",
+ "sha256": "955f09c82b8462b3f9aabb9f76eb26330bb459553cffe60cee3002a9edcd8520",
+ "notes": "Čovječuljak sa savjetima, 11 widgeta, gradovi na vrhu i osvježavanje povlačenjem nadole."
 }
