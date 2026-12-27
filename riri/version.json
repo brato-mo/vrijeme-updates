@@ -1,7 +1,7 @@
 {
- "code": 2,
- "name": "1.1",
- "apk": "Riri-1.1.apk",
- "sha256": "41203908be8fc10fc604d3347b25fd0c039f48ae0b0a088c59e056f1e0f4b44d",
- "notes": "Šareni folderi, teme, omiljene i tajmer za spavanje."
+ "code": 3,
+ "name": "1.2",
+ "apk": "Riri-1.2.apk",
+ "sha256": "08d02d0b7b4c56d3022acbb81e010e3cc3f5bd85132f7c5e505de85bf45b68c3",
+ "notes": "Mnogo bolje traženje tekstova, Genius, Šou u ritmu i dijagnostika."
 }
