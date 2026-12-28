@@ -1,8 +1,8 @@
 {
- "code": 19,
- "name": "2.8",
- "apk": "Riri-2.8.apk",
- "sha256": "475b210ce2bfa97f1e3c1630cb700fe0d56ad7b20f14bae506220a220ab66ba0",
- "notes": "Tekst se otvara i zatvara čisto, i ima istu pokretnu pozadinu kao plejer",
- "notes_en": "Lyrics open and close cleanly and share the player's moving background"
+ "code": 20,
+ "name": "2.9",
+ "apk": "Riri-2.9.apk",
+ "sha256": "85ee96855714d011c119a2d6f75e1f4a90fcc1121bdb6e1d88bc68193931c701",
+ "notes": "Izvođač se zatvara čisto, a promjena pjesme ide bez zastoja",
+ "notes_en": "Artists close cleanly and songs change without a hitch"
 }
