@@ -1,8 +1,8 @@
 {
- "code": 8,
- "name": "1.7",
- "apk": "Riri-1.7.apk",
- "sha256": "05bbc37f9974021bf791443f8a2201ec7e4b5a97ae02d2e0ea95a3a15fbf8a1d",
- "notes": "Više tekstova prati pjesmu, iz više izvora. Meniji više ne zapinju uz tastaturu.",
- "notes_en": "More lyrics follow the song, from more sources. Menus no longer stutter with the keyboard."
+ "code": 9,
+ "name": "1.8",
+ "apk": "Riri-1.8.apk",
+ "sha256": "8d533534f96f0b20880af89278846fe9c3a648bb1bf9ea17aa3ecd868e566906",
+ "notes": "Nalazi više tekstova i ne odustaje na pola, tekst glatko prati prst, omot se mekano stapa.",
+ "notes_en": "Finds more lyrics and no longer gives up halfway, lyrics glide with your finger, softer cover motion."
 }
