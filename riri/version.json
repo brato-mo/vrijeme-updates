@@ -1,8 +1,8 @@
 {
- "code": 6,
- "name": "1.5",
- "apk": "Riri-1.5.apk",
- "sha256": "8538788120a322fc013be9984a3c3f37d29f5d48d6fb8b4ecdf258ac02d0c5c6",
- "notes": "Riri se od sad ažurira sama. Prevuci gore za sljedeće pjesme, i možeš izbrisati pjesmu.",
- "notes_en": "Riri now updates itself. Swipe up for the next songs, and you can delete a song."
+ "code": 7,
+ "name": "1.6",
+ "apk": "Riri-1.6.apk",
+ "sha256": "6eb6b0e690c8b181e212cbcc9a804336a44482209f52b3843ae38a03cd412796",
+ "notes": "Krugić koji se puni dok se Riri ažurira.",
+ "notes_en": "A circle that fills while Riri updates."
 }
