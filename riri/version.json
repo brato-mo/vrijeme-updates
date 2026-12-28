@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "2.1",
- "apk": "Riri-2.1.apk",
- "sha256": "2a16563606ff92e05fdce609c072acd0502a35770917d8ca861ddbc7f9baf356",
- "notes": "Ulazna animacija je manja, bez zumiranja i ne zapinje dok se pjesme učitavaju",
- "notes_en": "The opening animation is smaller, without zooming, and no longer stutters while songs load"
+ "code": 13,
+ "name": "2.2",
+ "apk": "Riri-2.2.apk",
+ "sha256": "688d978bba29ecdcadffc59b396e83f968369f181d61c7fac835682aed141e64",
+ "notes": "Glađe prvo otvaranje velikog ekrana i mijenjanje pjesme, detaljnija dijagnostika",
+ "notes_en": "Smoother first opening of the big screen and song changes, more detailed diagnostics"
 }
