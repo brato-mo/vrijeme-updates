@@ -1,8 +1,8 @@
 {
- "code": 18,
- "name": "2.7",
- "apk": "Riri-2.7.apk",
- "sha256": "c03153161a3f0fdb0382fa5704fdd3a6d64aaab648062fc4d151dc8bc7f7a78e",
- "notes": "Pokretna pozadina, gramofon, ekran za vožnju, widgeti, Liste i sedmični pregled, ista glasnoća, duple pjesme",
- "notes_en": "Moving background, turntable, driving screen, widgets, Lists and weekly review, same volume, duplicate songs"
+ "code": 19,
+ "name": "2.8",
+ "apk": "Riri-2.8.apk",
+ "sha256": "475b210ce2bfa97f1e3c1630cb700fe0d56ad7b20f14bae506220a220ab66ba0",
+ "notes": "Tekst se otvara i zatvara čisto, i ima istu pokretnu pozadinu kao plejer",
+ "notes_en": "Lyrics open and close cleanly and share the player's moving background"
 }
