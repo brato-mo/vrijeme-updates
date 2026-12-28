@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "1.8.2",
- "apk": "Vrijeme-1.8.2.apk",
- "sha256": "bcbbb9277b2a2235d27aa3e326ff769ba9de65351082dc16e51262944042a957",
- "notes": "Nova verzija se instalira čim izađeš iz aplikacije, i kad je force stop."
+ "code": 13,
+ "name": "1.8.3",
+ "apk": "Vrijeme-1.8.3.apk",
+ "sha256": "caa4c069a5956a03eb8875ef63db39e06c3ef196197a329cd5ee25e4844e2d37",
+ "notes": "Na svakom widgetu piše koji je grad."
 }
