@@ -1,7 +1,8 @@
 {
- "code": 3,
- "name": "1.2",
- "apk": "Riri-1.2.apk",
- "sha256": "08d02d0b7b4c56d3022acbb81e010e3cc3f5bd85132f7c5e505de85bf45b68c3",
- "notes": "Mnogo bolje traženje tekstova, Genius, Šou u ritmu i dijagnostika."
+ "code": 4,
+ "name": "1.3",
+ "apk": "Riri-1.3.apk",
+ "sha256": "617d74a499de2e78815cbb598856d8cdcd9df35d65618677f21a2f08f88015e2",
+ "notes": "Fluidne animacije, prevlačenje pjesama lijevo-desno i engleski jezik.",
+ "notes_en": "Fluid animations, swipe between songs and English language."
 }
