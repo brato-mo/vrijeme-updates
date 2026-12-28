@@ -1,8 +1,8 @@
 {
- "code": 10,
- "name": "1.9",
- "apk": "Riri-1.9.apk",
- "sha256": "d54088da967a3a7464f7daaf2bef923670a234189a3a709dac31917051037dcd",
- "notes": "Zaključani ekran: tekst i srce na kartici, i Riri preko cijelog ekrana (uključi u podešavanjima).",
- "notes_en": "Lock screen: lyrics and a heart on the card, and Riri across the whole screen (turn it on in settings)."
+ "code": 11,
+ "name": "2.0",
+ "apk": "Riri-2.0.apk",
+ "sha256": "014eb22cb930401c63f078774b29cf730c117ea60006f4bf83f660fb7da4b738",
+ "notes": "Ulazna animacija, svi pokreti urađeni iznova, stubići prate zvuk, kartice na vrhu se mogu pomjerati",
+ "notes_en": "Opening animation, all motion redone, bars follow the sound, top tabs can be moved"
 }
