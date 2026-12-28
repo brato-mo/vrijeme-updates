@@ -1,8 +1,8 @@
 {
- "code": 13,
- "name": "2.2",
- "apk": "Riri-2.2.apk",
- "sha256": "688d978bba29ecdcadffc59b396e83f968369f181d61c7fac835682aed141e64",
- "notes": "Glađe prvo otvaranje velikog ekrana i mijenjanje pjesme, detaljnija dijagnostika",
- "notes_en": "Smoother first opening of the big screen and song changes, more detailed diagnostics"
+ "code": 18,
+ "name": "2.7",
+ "apk": "Riri-2.7.apk",
+ "sha256": "c03153161a3f0fdb0382fa5704fdd3a6d64aaab648062fc4d151dc8bc7f7a78e",
+ "notes": "Pokretna pozadina, gramofon, ekran za vožnju, widgeti, Liste i sedmični pregled, ista glasnoća, duple pjesme",
+ "notes_en": "Moving background, turntable, driving screen, widgets, Lists and weekly review, same volume, duplicate songs"
 }
