@@ -1,8 +1,8 @@
 {
- "code": 11,
- "name": "2.0",
- "apk": "Riri-2.0.apk",
- "sha256": "014eb22cb930401c63f078774b29cf730c117ea60006f4bf83f660fb7da4b738",
- "notes": "Ulazna animacija, svi pokreti urađeni iznova, stubići prate zvuk, kartice na vrhu se mogu pomjerati",
- "notes_en": "Opening animation, all motion redone, bars follow the sound, top tabs can be moved"
+ "code": 12,
+ "name": "2.1",
+ "apk": "Riri-2.1.apk",
+ "sha256": "2a16563606ff92e05fdce609c072acd0502a35770917d8ca861ddbc7f9baf356",
+ "notes": "Ulazna animacija je manja, bez zumiranja i ne zapinje dok se pjesme učitavaju",
+ "notes_en": "The opening animation is smaller, without zooming, and no longer stutters while songs load"
 }
