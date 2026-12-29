@@ -1,8 +1,8 @@
 {
- "code": 20,
- "name": "2.9",
- "apk": "Riri-2.9.apk",
- "sha256": "85ee96855714d011c119a2d6f75e1f4a90fcc1121bdb6e1d88bc68193931c701",
- "notes": "Izvođač se zatvara čisto, a promjena pjesme ide bez zastoja",
- "notes_en": "Artists close cleanly and songs change without a hitch"
+ "code": 21,
+ "name": "3.0",
+ "apk": "Riri-3.0.apk",
+ "sha256": "2b954fb2aa66c76532e2453eff7641c35a30d3868edad8e4c66f3378046ed1dc",
+ "notes": "Promijeni omot s neta ili iz telefona, i kvačice u imenima pjesama",
+ "notes_en": "Change covers from the web or your phone, and accents in song titles"
 }
