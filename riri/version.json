@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "3.0",
- "apk": "Riri-3.0.apk",
- "sha256": "2b954fb2aa66c76532e2453eff7641c35a30d3868edad8e4c66f3378046ed1dc",
- "notes": "Promijeni omot s neta ili iz telefona, i kvačice u imenima pjesama",
- "notes_en": "Change covers from the web or your phone, and accents in song titles"
+ "code": 22,
+ "name": "3.1",
+ "apk": "Riri-3.1.apk",
+ "sha256": "5551a2f534be2e525f85add2d4f7fd1dd6cf09cfc1710bc18bd10f08783ccebc",
+ "notes": "Imena bez navodnika viška",
+ "notes_en": "Titles without stray quote marks"
 }
