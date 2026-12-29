@@ -1,8 +1,8 @@
 {
- "code": 22,
- "name": "3.1",
- "apk": "Riri-3.1.apk",
- "sha256": "5551a2f534be2e525f85add2d4f7fd1dd6cf09cfc1710bc18bd10f08783ccebc",
- "notes": "Imena bez navodnika viška",
- "notes_en": "Titles without stray quote marks"
+ "code": 23,
+ "name": "3.2",
+ "apk": "Riri-3.2.apk",
+ "sha256": "7f471b0640dbafc8114c3851ae841f5c9d5fcb7d063b7dcd50ab1fa764422bb6",
+ "notes": "Zaključani ekran u Ririnom crvenom i crveni okvir na omotu",
+ "notes_en": "Lock screen in Riri red and a red frame on the cover"
 }
