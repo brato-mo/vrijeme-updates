@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "1.8.4",
- "apk": "Vrijeme-1.8.4.apk",
- "sha256": "4229b19fbead5b37ba0a3e20737723322b388520f1a6ce3610fe1ee186b27793",
- "notes": "Widget s kišom kaže kad kiša stvarno počinje i da su milimetri ukupno."
+ "code": 15,
+ "name": "1.9",
+ "apk": "Vrijeme-1.9.apk",
+ "sha256": "dad7f6fd485780652fc30098e8f42a978df88d0369287a653448eb50c22b047d",
+ "notes": "Tačniji savjeti za kišu i snijeg, sigurnija jutarnja poruka i upozorenja za grad u kojem si."
 }
