@@ -1,7 +1,7 @@
 {
- "code": 3,
- "name": "1.2",
- "apk": "Downloader-1.2.apk",
- "sha256": "8fb127b61306da57d8f2fd1e1c8dfb8eefb7100079d3622d92484a8fa852be06",
- "notes": "Ispravljen odsječeni broj brzine. Torrenti brže nalaze izvore, a u Detaljima piše odgovaraju li trackeri i mreža."
+ "code": 4,
+ "name": "1.3",
+ "apk": "Downloader-1.3.apk",
+ "sha256": "da48ad91a691b1a387ad5afbebf7d46eb09c5b17c69c6c0fc18ece6e09cfef4b",
+ "notes": "MP3 sada radi i za video sa zvukom 5.1. Kad se MP3 ne može napraviti, piše pravi razlog. Naslovi novih pjesama su bez viška crtice na kraju."
 }
