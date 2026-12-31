@@ -1,8 +1,8 @@
 {
- "code": 23,
- "name": "3.2",
- "apk": "Riri-3.2.apk",
- "sha256": "7f471b0640dbafc8114c3851ae841f5c9d5fcb7d063b7dcd50ab1fa764422bb6",
- "notes": "Zaključani ekran u Ririnom crvenom i crveni okvir na omotu",
- "notes_en": "Lock screen in Riri red and a red frame on the cover"
+ "code": 24,
+ "name": "3.3",
+ "apk": "Riri-3.3.apk",
+ "sha256": "d538c76e468e56967088a87a9821adcbe43ec708085710d53dd3a369c5476681",
+ "notes": "Dugmad gore desno u folderu opet rade. Izbriši folder: drži folder ili dodirni tri tačke u njemu. Prvo piše koliko se pjesama briše",
+ "notes_en": "The buttons at the top right of a folder work again. Delete folder: hold a folder or tap the three dots inside it. It first shows how many songs will be deleted"
 }
