@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "1.5",
- "apk": "Downloader-1.5.apk",
- "sha256": "727c5e40cd686ff29161627fa654325fcbffbb9a107715ca25c9a4a23ae07775",
- "notes": "Svijetla tema i pet boja po izboru. Šest vrsta grafa brzine, cijelo skidanje stane u jedan prozor. YouTube link se prepozna odmah, a pjesma kreće za par sekundi. Kanta pokazuje šta je obrisano s telefona. Svajp mijenja Sve, U toku i Završeno i otvara Grupe. Noćni raspored i raspakivanje ZIP-a."
+ "code": 7,
+ "name": "1.5.1",
+ "apk": "Downloader-1.5.1.apk",
+ "sha256": "7db1cd07fffa86c134f48ecacd15328f11ace168b6ec4b51fff54bb585e90264",
+ "notes": "Ispravljeno rušenje kad se svajpom pređe na praznu karticu. Grupe i lista su oštre dok ih vučeš."
 }
