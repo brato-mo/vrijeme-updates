@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.8",
- "apk": "Downloader-1.8.apk",
- "sha256": "61bf524db758cf82fcda3d4019b096cee29320ad5ef428f3711fdd834d273580",
- "notes": "Novo: TorBox za magnete, torrente i linkove s hostera. Poveži ga u Postavkama, pa pri dodavanju biraš TorBox ili telefon. YouTube radi kao i do sada. Popravljeno: brisanje duplog torrenta više ne dira fajlove prvog, nazivi fajlova i čitanje linkova su tačniji, a izbor ostaje i kad okreneš telefon."
+ "code": 11,
+ "name": "1.9",
+ "apk": "Downloader-1.9.apk",
+ "sha256": "4b8033f3f44f1f9f3a35fc538e9102256bee7e405965411a54435f368ec5d1c4",
+ "notes": "Novo: Moj TorBox (sve s tvog računa, skini ili gledaj odmah bez skidanja), raspakivanje RAR i 7z arhiva i onih s lozinkom, pretraga i redoslijed liste, titlovi za filmove i slanje fajlova na računar preko kućnog Wi-Fi-ja. Skini ponovo sada zamijeni stari fajl."
 }
