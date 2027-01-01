@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "1.3",
- "apk": "Downloader-1.3.apk",
- "sha256": "da48ad91a691b1a387ad5afbebf7d46eb09c5b17c69c6c0fc18ece6e09cfef4b",
- "notes": "MP3 sada radi i za video sa zvukom 5.1. Kad se MP3 ne može napraviti, piše pravi razlog. Naslovi novih pjesama su bez viška crtice na kraju."
+ "code": 6,
+ "name": "1.5",
+ "apk": "Downloader-1.5.apk",
+ "sha256": "727c5e40cd686ff29161627fa654325fcbffbb9a107715ca25c9a4a23ae07775",
+ "notes": "Svijetla tema i pet boja po izboru. Šest vrsta grafa brzine, cijelo skidanje stane u jedan prozor. YouTube link se prepozna odmah, a pjesma kreće za par sekundi. Kanta pokazuje šta je obrisano s telefona. Svajp mijenja Sve, U toku i Završeno i otvara Grupe. Noćni raspored i raspakivanje ZIP-a."
 }
