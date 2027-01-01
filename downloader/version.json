@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "1.6",
- "apk": "Downloader-1.6.apk",
- "sha256": "b63de3061dd2680d7a422511e7dccc9f9f83557cf16eb9b81d2b95b27661491b",
- "notes": "Kad nešto uklanjaš, možeš označiti još stavki ili sve odjednom. Obrada pjesama ima svoj crveni graf desno od preuzimanja, s brojem obrađenih i nazivom plejliste."
+ "code": 9,
+ "name": "1.7",
+ "apk": "Downloader-1.7.apk",
+ "sha256": "03532b55c2b7cbcf28dbf9a4122099f816d9f836a445f80fa24ee4475cef03a2",
+ "notes": "Skinuta plejlista je sada jedan red. Dodirom se otvori, a dodir na crtu sa strane je opet skupi. Cijela plejlista se može pauzirati ili ukloniti odjednom."
 }
